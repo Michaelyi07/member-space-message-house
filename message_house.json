@@ -1,0 +1,71 @@
+{
+  "house_id": "MH-S1-BRAND-018",
+  "version": "1.0",
+  "created": "2026-11-27",
+  "status": "active",
+  "language": "zh-CN",
+  "word_gate_rule": "中文字符计数，不含标点与空白；roof<=25，supporting<=30",
+  "roof": {
+    "node_id": "roof",
+    "level": 1,
+    "text": "找到彼此，建立信任，促成合作——产业资源连接平台",
+    "gate_max_chars": 25
+  },
+  "pillars": [
+    {
+      "node_id": "pillar_1",
+      "level": 2,
+      "parent_id": "roof",
+      "name": "找到彼此",
+      "name_en": "find-each-other",
+      "position": 1,
+      "tagline": "让会员企业在平台内互相看见、精准对接",
+      "supporting": [
+        {"msg_id": "MSG-101", "level": 3, "parent_id": "pillar_1", "text": "业务档案统一沉淀于会员数据中台，资源可检索可匹配", "gate_max_chars": 30, "proof_ref": ["E-001"], "status": "active"},
+        {"msg_id": "MSG-102", "level": 3, "parent_id": "pillar_1", "text": "资源对接与商机流转全流程线上化，一面之缘变成合作线索", "gate_max_chars": 30, "proof_ref": ["E-002"], "status": "active"},
+        {"msg_id": "MSG-103", "level": 3, "parent_id": "pillar_1", "text": "小程序会员端自助发布需求、发现彼此", "gate_max_chars": 30, "proof_ref": ["E-004"], "status": "active"}
+      ]
+    },
+    {
+      "node_id": "pillar_2",
+      "level": 2,
+      "parent_id": "roof",
+      "name": "建立信任",
+      "name_en": "build-trust",
+      "position": 2,
+      "tagline": "用真实数据与全程留痕，让合作有据可依",
+      "supporting": [
+        {"msg_id": "MSG-201", "level": 3, "parent_id": "pillar_2", "text": "每次接触在 CRM 统一留痕，往来记录可追溯", "gate_max_chars": 30, "proof_ref": ["E-007"], "status": "active"},
+        {"msg_id": "MSG-202", "level": 3, "parent_id": "pillar_2", "text": "数据存储在会员企业自有云账号，数据主权归会员企业", "gate_max_chars": 30, "proof_ref": ["E-006"], "status": "active"},
+        {"msg_id": "MSG-203", "level": 3, "parent_id": "pillar_2", "text": "知识库与 SOP 工作台沉淀经过验证的协作方法", "gate_max_chars": 30, "proof_ref": ["E-003"], "status": "active"}
+      ]
+    },
+    {
+      "node_id": "pillar_3",
+      "level": 2,
+      "parent_id": "roof",
+      "name": "促成合作",
+      "name_en": "enable-cooperation",
+      "position": 3,
+      "tagline": "从意向到签约的全流程陪伴",
+      "supporting": [
+        {"msg_id": "MSG-301", "level": 3, "parent_id": "pillar_3", "text": "招商业务员工作台统一跟进，商机不漏接", "gate_max_chars": 30, "proof_ref": ["E-005"], "status": "active"},
+        {"msg_id": "MSG-302", "level": 3, "parent_id": "pillar_3", "text": "管理驾驶舱透视合作进程，全局可视", "gate_max_chars": 30, "proof_ref": ["E-008"], "status": "active"},
+        {"msg_id": "MSG-303", "level": 3, "parent_id": "pillar_3", "text": "约百家会员企业同场生态，合作机会密度高", "gate_max_chars": 30, "proof_ref": ["E-009"], "status": "active"}
+      ]
+    }
+  ],
+  "foundation": {
+    "node_id": "foundation",
+    "level": 2,
+    "parent_id": null,
+    "values": [
+      {"value_id": "V-1", "name": "数据主权至上", "statement": "会员企业的数据，永远存放在会员企业自己的云账号里"},
+      {"value_id": "V-2", "name": "真实透明", "statement": "档案、记录、证明点皆可审计，不夸大、不虚构"},
+      {"value_id": "V-3", "name": "长期陪伴", "statement": "从入驻、续约到跨企业合作，陪会员企业走完每一步"},
+      {"value_id": "V-4", "name": "开放共赢", "statement": "平台的价值，来自会员企业之间的连接密度"}
+    ]
+  },
+  "audience_emphasis_ref": "audience_emphasis.md",
+  "proof_list_ref": "proof_points.csv"
+}

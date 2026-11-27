@@ -1,0 +1,11 @@
+evidence_id,evidence_type,statement,source,status
+E-001,capability,会员企业业务档案统一沉淀于会员数据中台,brief-derived,active
+E-002,capability,资源对接与商机流转全流程线上化,brief-derived,active
+E-003,capability,知识库与SOP工作台沉淀经营与协作方法,brief-derived,active
+E-004,capability,微信小程序会员端支持自助发现与发起对接,brief-derived,active
+E-005,capability,招商业务员工作台统一管理跟进过程,brief-derived,active
+E-006,assurance,数据存储于会员企业自有云账号，数据主权归会员企业,brief-derived,active
+E-007,capability,员工与会员的每次接触在CRM中统一留痕,brief-derived,active
+E-008,capability,管理驾驶舱提供经营与协作的全局视图,brief-derived,active
+E-009,scale,平台生态拥有约100家会员企业（虚构规模口径，源自工单背景描述）,brief-derived,active
+E-010,partnership,与本地产业服务商的合作网络（待核心团队评审后启用）,brief-derived,draft

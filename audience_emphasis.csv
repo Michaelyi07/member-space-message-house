@@ -1,0 +1,4 @@
+audience_id,audience_name,journey_stage,priority_pillar_id,second_pillar_id,rationale
+A1,prospective_members 潜在会员,发现期 discovery,pillar_1,pillar_2,初识阶段的首要问题是这里有没有我要找的人与资源：优先讲找到彼此（档案可查、需求可匹配）；信任证据作为第二层支撑降低尝试门槛
+A2,existing_members 现有会员,信任与留存期 onboarding/trust,pillar_2,pillar_3,已入驻会员关心的是平台是否可靠、投入是否值得：优先讲建立信任（留痕可追溯、数据主权）；合作撮合作为第二层引导深化使用
+A3,partners 合作伙伴,联合拓展期 co-selling,pillar_3,pillar_1,合作伙伴关心的是能不能一起做成生意：优先讲促成合作（跟进闭环、全局可视、生态密度）；找到彼此作为第二层说明获客路径

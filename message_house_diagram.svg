@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="800" viewBox="0 0 1140 800" font-family="Microsoft YaHei, SimHei, sans-serif">
+  <rect x="0" y="0" width="1140" height="800" fill="#FFFFFF"/>
+  <text x="570" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#1A1A1A">会员空间平台 · 品牌信息屋（Message House）</text>
+  <text x="570" y="56" text-anchor="middle" font-size="11" fill="#666666">S1-BRAND-018 · v1.0 · 2026-11-27 · 全部内容为虚构测试口径</text>
+
+  <!-- Roof -->
+  <polygon points="90,120 1050,120 960,72 180,72" fill="#2F5D8C"/>
+  <text x="570" y="90" text-anchor="middle" font-size="10" fill="#CFE0F0">屋顶 · 一句话品牌主张（roof，≤25 字）</text>
+  <text x="570" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#FFFFFF">找到彼此，建立信任，促成合作——产业资源连接平台</text>
+
+  <!-- Pillar 1 -->
+  <rect x="30" y="140" width="340" height="500" rx="6" fill="#EAF1F8" stroke="#2F5D8C" stroke-width="2"/>
+  <rect x="30" y="140" width="340" height="46" rx="6" fill="#2F5D8C"/>
+  <text x="200" y="170" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">支柱一 · 找到彼此</text>
+  <text x="200" y="206" text-anchor="middle" font-size="12" fill="#2F5D8C">让会员企业在平台内互相看见、精准对接</text>
+  <rect x="46" y="224" width="308" height="128" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="60" y="246" font-size="11" fill="#888888">MSG-101</text>
+  <text x="60" y="270" font-size="13" fill="#1A1A1A">业务档案统一沉淀于会员数据中台</text>
+  <text x="60" y="290" font-size="13" fill="#1A1A1A">资源可检索可匹配</text>
+  <text x="60" y="336" font-size="11" fill="#8C6D2F">证明点：E-001（会员数据中台）</text>
+  <rect x="46" y="364" width="308" height="128" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="60" y="386" font-size="11" fill="#888888">MSG-102</text>
+  <text x="60" y="410" font-size="13" fill="#1A1A1A">资源对接与商机流转全流程线上化</text>
+  <text x="60" y="430" font-size="13" fill="#1A1A1A">一面之缘变成合作线索</text>
+  <text x="60" y="476" font-size="11" fill="#8C6D2F">证明点：E-002（商机流转线上化）</text>
+  <rect x="46" y="504" width="308" height="120" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="60" y="526" font-size="11" fill="#888888">MSG-103</text>
+  <text x="60" y="550" font-size="13" fill="#1A1A1A">小程序会员端自助发布需求</text>
+  <text x="60" y="570" font-size="13" fill="#1A1A1A">发现彼此</text>
+  <text x="60" y="608" font-size="11" fill="#8C6D2F">证明点：E-004（小程序会员端）</text>
+
+  <!-- Pillar 2 -->
+  <rect x="400" y="140" width="340" height="500" rx="6" fill="#EAF1F8" stroke="#2F5D8C" stroke-width="2"/>
+  <rect x="400" y="140" width="340" height="46" rx="6" fill="#2F5D8C"/>
+  <text x="570" y="170" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">支柱二 · 建立信任</text>
+  <text x="570" y="206" text-anchor="middle" font-size="12" fill="#2F5D8C">用真实数据与全程留痕，让合作有据可依</text>
+  <rect x="416" y="224" width="308" height="128" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="430" y="246" font-size="11" fill="#888888">MSG-201</text>
+  <text x="430" y="270" font-size="13" fill="#1A1A1A">每次接触在 CRM 统一留痕</text>
+  <text x="430" y="290" font-size="13" fill="#1A1A1A">往来记录可追溯</text>
+  <text x="430" y="336" font-size="11" fill="#8C6D2F">证明点：E-007（CRM 统一留痕）</text>
+  <rect x="416" y="364" width="308" height="128" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="430" y="386" font-size="11" fill="#888888">MSG-202</text>
+  <text x="430" y="410" font-size="13" fill="#1A1A1A">数据存储在会员企业自有云账号</text>
+  <text x="430" y="430" font-size="13" fill="#1A1A1A">数据主权归会员企业</text>
+  <text x="430" y="476" font-size="11" fill="#8C6D2F">证明点：E-006（数据主权）</text>
+  <rect x="416" y="504" width="308" height="120" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="430" y="526" font-size="11" fill="#888888">MSG-203</text>
+  <text x="430" y="550" font-size="13" fill="#1A1A1A">知识库与 SOP 工作台</text>
+  <text x="430" y="570" font-size="13" fill="#1A1A1A">沉淀经过验证的协作方法</text>
+  <text x="430" y="608" font-size="11" fill="#8C6D2F">证明点：E-003（知识库与 SOP）</text>
+
+  <!-- Pillar 3 -->
+  <rect x="770" y="140" width="340" height="500" rx="6" fill="#EAF1F8" stroke="#2F5D8C" stroke-width="2"/>
+  <rect x="770" y="140" width="340" height="46" rx="6" fill="#2F5D8C"/>
+  <text x="940" y="170" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">支柱三 · 促成合作</text>
+  <text x="940" y="206" text-anchor="middle" font-size="12" fill="#2F5D8C">从意向到签约的全流程陪伴</text>
+  <rect x="786" y="224" width="308" height="128" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="800" y="246" font-size="11" fill="#888888">MSG-301</text>
+  <text x="800" y="270" font-size="13" fill="#1A1A1A">招商业务员工作台统一跟进</text>
+  <text x="800" y="290" font-size="13" fill="#1A1A1A">商机不漏接</text>
+  <text x="800" y="336" font-size="11" fill="#8C6D2F">证明点：E-005（业务员工作台）</text>
+  <rect x="786" y="364" width="308" height="128" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="800" y="386" font-size="11" fill="#888888">MSG-302</text>
+  <text x="800" y="410" font-size="13" fill="#1A1A1A">管理驾驶舱透视合作进程</text>
+  <text x="800" y="430" font-size="13" fill="#1A1A1A">全局可视</text>
+  <text x="800" y="476" font-size="11" fill="#8C6D2F">证明点：E-008（管理驾驶舱）</text>
+  <rect x="786" y="504" width="308" height="120" rx="4" fill="#FFFFFF" stroke="#B9CCE0"/>
+  <text x="800" y="526" font-size="11" fill="#888888">MSG-303</text>
+  <text x="800" y="550" font-size="13" fill="#1A1A1A">约百家会员企业同场生态</text>
+  <text x="800" y="570" font-size="13" fill="#1A1A1A">合作机会密度高</text>
+  <text x="800" y="608" font-size="11" fill="#8C6D2F">证明点：E-009（生态规模）</text>
+
+  <!-- Foundation -->
+  <rect x="30" y="660" width="1080" height="110" rx="6" fill="#F4EDE0" stroke="#8C6D2F" stroke-width="2"/>
+  <text x="570" y="686" text-anchor="middle" font-size="12" font-weight="bold" fill="#8C6D2F">地基 · 品牌价值观（foundation）</text>
+  <text x="150" y="716" text-anchor="middle" font-size="13" font-weight="bold" fill="#1A1A1A">数据主权至上</text>
+  <text x="150" y="738" text-anchor="middle" font-size="10.5" fill="#444444">数据存在会员企业</text>
+  <text x="150" y="754" text-anchor="middle" font-size="10.5" fill="#444444">自己的云账号里</text>
+  <text x="410" y="716" text-anchor="middle" font-size="13" font-weight="bold" fill="#1A1A1A">真实透明</text>
+  <text x="410" y="738" text-anchor="middle" font-size="10.5" fill="#444444">档案记录皆可审计</text>
+  <text x="410" y="754" text-anchor="middle" font-size="10.5" fill="#444444">不夸大、不虚构</text>
+  <text x="670" y="716" text-anchor="middle" font-size="13" font-weight="bold" fill="#1A1A1A">长期陪伴</text>
+  <text x="670" y="738" text-anchor="middle" font-size="10.5" fill="#444444">从入驻续约到合作</text>
+  <text x="670" y="754" text-anchor="middle" font-size="10.5" fill="#444444">陪会员企业走完每一步</text>
+  <text x="930" y="716" text-anchor="middle" font-size="13" font-weight="bold" fill="#1A1A1A">开放共赢</text>
+  <text x="930" y="738" text-anchor="middle" font-size="10.5" fill="#444444">平台价值来自会员</text>
+  <text x="930" y="754" text-anchor="middle" font-size="10.5" fill="#444444">之间的连接密度</text>
+</svg>
